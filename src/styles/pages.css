@@ -1,0 +1,23 @@
+.home-page {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+.stop-detail-page {
+  animation: fadeIn 0.3s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-page,
+  .stop-detail-page {
+    padding: 0 0.5rem;
+  }
+}

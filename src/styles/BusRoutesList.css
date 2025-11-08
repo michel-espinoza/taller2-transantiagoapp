@@ -1,0 +1,173 @@
+.bus-routes-container {
+  background: white;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.stop-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 2rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 2px solid #eee;
+}
+
+.stop-header h2 {
+  color: #333;
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+}
+
+.stop-code {
+  color: #666;
+  font-size: 0.9rem;
+  margin: 0;
+}
+
+.btn-favorite {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  transition: transform 0.3s, filter 0.3s;
+  padding: 0.5rem;
+  line-height: 1;
+}
+
+.btn-favorite:hover {
+  transform: scale(1.2);
+}
+
+.btn-favorite.active {
+  filter: drop-shadow(0 0 5px gold);
+}
+
+.btn-back {
+  background-color: #667eea;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-weight: bold;
+  margin-bottom: 1.5rem;
+  transition: background-color 0.3s;
+}
+
+.btn-back:hover {
+  background-color: #5568d3;
+}
+
+/* Services List */
+.services-list {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.service-card {
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  padding: 1.5rem;
+  background-color: #fafafa;
+  transition: box-shadow 0.3s;
+}
+
+.service-card:hover {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.1);
+}
+
+.service-id {
+  background-color: #c41e3a;
+  color: white;
+  padding: 0.75rem 1rem;
+  border-radius: 4px;
+  margin-bottom: 1rem;
+  display: inline-block;
+  font-size: 1rem;
+  margin-top: 0;
+}
+
+.status {
+  color: #666;
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+
+.buses-list {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.bus-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1rem;
+  background: white;
+  border-radius: 4px;
+  border-left: 4px solid #c41e3a;
+  transition: background-color 0.3s;
+}
+
+.bus-item:hover {
+  background-color: #f9f9f9;
+}
+
+.bus-id {
+  font-weight: bold;
+  font-size: 0.85rem;
+  background-color: #c41e3a;
+  color: white;
+  padding: 0.35rem 0.75rem;
+  border-radius: 4px;
+  min-width: 70px;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.bus-info {
+  flex: 1;
+}
+
+.distance,
+.arrival-time {
+  margin: 0.35rem 0;
+  color: #555;
+  font-size: 0.9rem;
+}
+
+.no-buses,
+.no-services {
+  color: #999;
+  text-align: center;
+  padding: 1.5rem;
+  font-style: italic;
+  background-color: #f0f0f0;
+  border-radius: 4px;
+}
+
+@media (max-width: 768px) {
+  .bus-routes-container {
+    padding: 1.5rem;
+  }
+
+  .stop-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1rem;
+  }
+
+  .bus-item {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .bus-id {
+    width: 100%;
+    text-align: left;
+  }
+}
